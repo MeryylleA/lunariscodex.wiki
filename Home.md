@@ -42,8 +42,8 @@ Dive deeper into the components of Lunaris Codex:
     *   [[Checkpointing & Resuming]]: How checkpoints are saved and how to resume training.
     *   [[LoRA vs. Full Fine-tuning]]: How to configure each mode.
 *   **C++ Utilities**
-    *   [[Lunaris Data Analyzer (`lunaris_data_analyzer`)]]: Guide to using the C++ tool for inspecting `.memmap` files.
-    *   [[Lunaris Text Cleaner (`lunaris_text_cleaner`)]]: Guide to using the C++ tool for cleaning raw text data.
+    *   [[Lunaris Data Analyzer]]: Guide to using the C++ tool for inspecting `.memmap` files.
+    *   [[Lunaris Text Cleaner]]: Guide to using the C++ tool for cleaning raw text data.
 *   **Continuous Integration (CI)**
     *   [[CI Workflow with GitHub Actions]]: Understanding our automated testing pipeline.
 *   **CodeQL Security Scanning**
