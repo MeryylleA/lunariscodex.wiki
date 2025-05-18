@@ -44,11 +44,6 @@ Dive deeper into the components of Lunaris Codex:
 *   **C++ Utilities**
     *   [[Lunaris Data Analyzer]]: Guide to using the C++ tool for inspecting `.memmap` files.
     *   [[Lunaris Text Cleaner]]: Guide to using the C++ tool for cleaning raw text data.
-*   **Continuous Integration (CI)**
-    *   [[CI Workflow with GitHub Actions]]: Understanding our automated testing pipeline.
-*   **CodeQL Security Scanning**
-    *   [[CodeQL Analysis Setup]]: How CodeQL is configured for static code analysis.
-
 ---
 
 ## 🤝 Community & Contribution
