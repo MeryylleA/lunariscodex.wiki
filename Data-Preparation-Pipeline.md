@@ -176,7 +176,7 @@ python prepare_data.py \
     --max_length 512 \ # Each chunk will be at most 512 tokens
     --output_path ./processed_data/book_chunks.memmap
 ```
-The script will tokenize the entire file içeriğiand then yield chunks of `max_length` tokens.
+The script will tokenize the entire file content then yield chunks of `max_length` tokens.
 
 ---
 
